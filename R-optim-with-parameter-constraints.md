@@ -1,4 +1,4 @@
-'''R
+```R
 trylog0=function(Var){
 	tau1=Var[1]
 	tau1=tau2
@@ -37,4 +37,4 @@ tau2=Var[2]
 getout2(tau1,tau2)
 }
 optim(par=c(0.5,0.5),trylog2)
-'''
+```
